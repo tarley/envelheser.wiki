@@ -26,7 +26,7 @@
 + Or pluses
 
 # Veja outros exemplos
-<Teste | pagina_teste >
+[[Testo do link|pagina-teste]]
 <https://guides.github.com/features/mastering-markdown>
 
 <https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet>
