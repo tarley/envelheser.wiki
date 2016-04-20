@@ -26,6 +26,7 @@
 + Or pluses
 
 # Veja outros exemplos
+<Teste | pagina_teste >
 <https://guides.github.com/features/mastering-markdown>
 
 <https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet>
