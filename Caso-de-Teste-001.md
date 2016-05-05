@@ -8,4 +8,3 @@
 |Inserido o nome Iracir     |O sistema pesquisa pelo nome do paciente e retorna a lista aproximada de nomes que começam com a letra " I " e assim buscando os dados do mesmo. 
 | Selecionado o nome do paciente no autocomplete | O sistema preencheu os campos dos dados do paciente que estavam em branco
 
-***
