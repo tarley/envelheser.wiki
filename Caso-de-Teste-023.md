@@ -1,4 +1,7 @@
 | Roteiro       | Resultado Encontrado          | 
 | ------------- |:-------------:|
-|Entrar na URL<http:/www.envelheser.com> | O sistema exibe a tela em branco com os campos de pesquisa pelo nome do Cliente |
-| Inserido o nome José com acento| O sistema não exibiu nenhum opção de autocomplete|
+|Entrar na URL<http:/www.envelheser.com> | |
+| Selecionar o campo e inserir o nome do paciente José||
+|Ao habilitar o auto complete selecionar o nome correto do paciente|
+|Ao visualizar o prontuário do paciente, verificar se possui algum raio x disponível|
+|Ao verificar o raio x disponível tentar visualiza-lo|
