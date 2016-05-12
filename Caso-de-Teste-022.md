@@ -1,2 +1,5 @@
-#Inserção de mais de 5 prontuários
-|
+#Caso de Teste 022 - Inserção de mais de 5 prontuários
+| Roteiro       | Resultado Encontrado          | 
+| ------------- |:-------------:|
+|Entrar na URL<http:/www.envelheser.com> | O sistema exibe a tela em branco com os campos de pesquisa pelo nome do Cliente |
+| Inserido o nome José com acento| O sistema não exibiu nenhum opção de autocomplete|
