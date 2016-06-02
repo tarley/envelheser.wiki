@@ -3,7 +3,7 @@
 |------------ | -------------|
 Entrar na URL: <http://www.envelheser.com> | O sistema exibe a tela em branco com os campos de pesquisa pelo nome do Cliente |
 Inserir o nome de um Paciente no campo de busca | Inserido o nome da paciente Luiza
-Logo após inserir o nome o autocomplete é habilitado disponibilizando o nome do paciente.|Selecionado o paciente correto os dados foram preenchidos corretamente com o auto complete
+Logo após selecionar o nome é habilitado e disponibilizado o nome do paciente.|Selecionado o paciente correto os dados foram preenchidos corretamente 
 Quando selecionado o nome do paciente, tentar realizar a busca do seu histórico de prontuário.|Feito tentativa de busca dos questionários da paciente Luiza, mas apareceu os questionários respondidos por outro paciente
 
 
