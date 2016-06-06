@@ -1,6 +1,6 @@
 # Caso de teste 026 - Inserir Medicamentos		 
 | Roteiro       | Resultado Encontrado         | 
-| ------------- |:-------------:|
+| ------------- |-------------|
 |Entrar na URL http://www.envelheser.com |O site abre , com os campos em branco e a procurar do paciente sendo pelo nome ou RG.
 |Selecionar o campo e inserir o nome do paciente |O sistema exibe a tela todos os pacientes com nome Monica
 |Ao escolher a pessoa correta, selecione em editar | Aparece os dados cadastrais do paciente
