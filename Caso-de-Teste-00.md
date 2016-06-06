@@ -1,7 +1,7 @@
 
 
 
-# Caso de teste 01 _Teste pesquisa por nome do paciente com sucesso		 
+# Caso de teste 023 _Teste pesquisa por nome do paciente com sucesso		 
 | Roteiro       | Resultado Encontrado          | 
 | ------------- |:-------------:|
 | Entrar na URL <http://www.envelheser.com>| O sistema exibe a tela com os campos para a busca do paciente pelo seu nome ou pelo RG, os campos para buscar os dados dos mesmo.
