@@ -1,6 +1,6 @@
 # Caso de Teste 9 - Teste salvar o prontuário de um paciente e acessar um outro prontuário sem sucesso		
 | Roteiro       | Resultado Encontrado          | 
-| ------------- |:-------------:|
+| ------------- |-------------|
 |  Entrar na URL <http://www.envelheser.com> |O sistema exibe a tela em branco com os campos de pesquisa pelo nome do Cliente |
 |Buscar um paciente (Iraci)|O sistema exibe os dados dela|
 |Inserir/salvar dados no prontuário|Sistema salva mas não retorna nenhuma mensagem |
