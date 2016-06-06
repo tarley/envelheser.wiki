@@ -1,7 +1,7 @@
-# Caso de teste 026 _Inserir Medicamentos		 
+# Caso de teste 026 - Inserir Medicamentos		 
 | Roteiro       | Resultado Encontrado         | 
 | ------------- |:-------------:|
-|Acessar o  envelheser.com |O site abre , com os campos em branco e a procurar do paciente sendo pelo nome ou RG.
+|Entrar na URL http://www.envelheser.com |O site abre , com os campos em branco e a procurar do paciente sendo pelo nome ou RG.
 |Selecionar o campo e inserir o nome do paciente |O sistema exibe a tela todos os pacientes com nome Monica
 |Ao escolher a pessoa correta, selecione em editar | Aparece os dados cadastrais do paciente
 |Selecionar opção para registrar um novo prontuário | Assim que selecionado um novo prontuário, abre as perguntas para serem feitas ao paciente.
