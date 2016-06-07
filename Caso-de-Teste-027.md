@@ -1,6 +1,6 @@
 #Caso de Teste 027 - Verificar se os medicamentos estão sendo salvos no prontuário.		
 | Roteiro       | Resultado Encontrado         | 
-| ------------- |-------------|
+| ------------- | ------------- |
 
 |Entrar na URL <http://www.envelheser.com> | Ao acessar o site, ele abre normal com o campo de consulta e o campo de todos os dados cadastrais.|
 |Selecionar o campo e inserir o nome do paciente | O sistema exibe a tela todos os pacientes com nome Joice
